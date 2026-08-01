@@ -1,2 +1,5 @@
 # .gitignore
 .env
+
+# Ignore node_modules
+addons/sql_desk
